@@ -28,7 +28,7 @@ development purposes.
 growth.cgi:	Processes user form input and calculates anthropometric indices using the data in the growth.pl module.
 growth.pl: Contains data describing the height, weight, weight-for-length and head circumference reference curves.
 
-### General Libaries	
+### General Libaries
 temporal.pl: Routines dealing with time calculations and conversions
 peds.pl: Routines frequently used in pediatrics
 forms-welchjj.pl: Miscellaneous forms-related routines
@@ -46,7 +46,7 @@ vitals.rc: The datafile used by peds_vitals.cgi
 ### Neonatology	
 respigam.cgi: Calculates the dosage of respigam and recommends an infusion protocol
 
-### Heme-Onc	
+### Heme-Onc
 iv_iron.cgi: Calculates the dosage of iv-iron required to correct a given hematocrit
 ivig.cgi: Calculates the dosage and infusion protocol for iv Ig
 

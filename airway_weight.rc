@@ -1,0 +1,16 @@
+#airway_weight.rc
+#Weight in kilograms is the index
+#Bag mask size, ral airway, oxygen mask, ET tube, laryngoscope
+#Urine catheter, chest tube
+0:neonatal:n/a:neonatal:2.5:0 Miller:5F:smallest:5F:5F:n/a
+1:neonatal:n/a:neonatal:2.5 to 3:0 Miller:5F:smallest:5F:5F:n/a
+2:neonatal:n/a:neonatal:3.0 to 3.5:0 Miller:5F:smallest:5F:5F:n/a
+3:infant:infant:newborn:3.0 to 3.5:1 Miller:8F:6F:5 to 8 F:5 to 8 F:10 to 12F
+8:child:small child:pediatric:3.5 to 4.0:1 Miller:8 to 10 F:6F:8 to 10 F:8 to 10F:16-20F
+12:child:child:peds:4.0 to 4.5:2 Miller:10F:6F:10F:10F:20 to 24F
+15:child:child:peds:4.5:2 Miller (or Macintosh):10F:6F:10 to 12F:10 to 12F:20 to 24F
+18:child:child:adult:5.0:2 Miller or Macintosh:10F:14F:12 to 14F:10 to 12F:24 to 32F
+25:child or adult:small adult:adult:5.5:2 to 3 Miller or Macintosh:10F:14F:14 to 18F:12F:28 to 32F
+33:adult:adult:adult:6.0:3:12F:14F:18F:12F:32 to 40F
+60:adult:adult:adult:7.0 (female)<br>8.0 (male):3 Miller or Macintosh:12F:14F:18F:12F:32 to 40F
+999:adult:adult:adult:7.0 (female)<br>8.0 (male):3 Miller or Macintosh:12F:14F:18F:12F:32 to 40F

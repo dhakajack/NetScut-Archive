@@ -1,0 +1,11 @@
+#airway_age.rc
+#Age in days, Bag Mask, Oral Airway, O2 mask, ET tube, Laryngoscope
+#Suction catheter, Stylet, NG tube, Urine Catheter, Chest Tube
+0:infant:infant:newborn:3.0 to 3.5:1 Miller:8F:6F:5 to 8F:5 to 8F:10 to 12F
+365:infant:small child:pediatric:3.5 to 4.0:1 Miller:8 to 10F:6F:8 to 10F:8 to 10F:16 to 20F
+730:child:child:pediatric:4.0 to 4.5:2 Miller:10F:6F:10F:10F:20 to 24F
+1095:child:child:pediatric:4.5:2 Miller (or Macintosh):10F:6F:10 to 12F:10 to 12F:20 to 24F
+1825:child:child:adult:5.0:2 Miller or Macintosh:10F:14F:12 to 14F:10 to 12F:24 to 32F
+2920:child or adult:small adult:adult:5.5:2 to 3 Miller or Macintosh:10F:14F:14 to 18F:12F:28 to 32F
+4380:adult:adult:adult:6.0:3:12F:14F:18F:12F:32 to 40F
+99999:adult:adult:adult:7.0 (female)<br>8.0 (male):12F:14F:18F:12F:32 to 40F

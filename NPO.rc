@@ -1,0 +1,8 @@
+#The amount of time that pts should be NPO
+#Age in days, hours for solids, hours for clears
+0:4:2
+180:6:3
+1080:8:3
+99999:8:3
+
+

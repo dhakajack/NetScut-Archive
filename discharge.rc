@@ -1,0 +1,124 @@
+[Diagnosis]
+ 
+ABO Isoimmunization
+Anemia of Prematurity
+Anemia of Vit. E Deficiency
+Apnea of Prematurity
+Appropriate for Gestational Age
+Brochopulmonary Dysplasia
+Congenital Heart Disease
+Delayed Cardiopulmonary Transition
+Gastroesophageal Reflux
+Hyperbilirubinemia
+Hypertension
+Hypovolemia
+Intraventricular Hemorrhage
+Large for Gestational Age
+Meconium Aspiration Syndrome
+Necrotizing Enterocolitis
+NEC-like Illness
+Patent Ductus Arteriosus
+Periventricular Leukomalacia
+Persistent Pulmonary Hypertension
+Prematurity
+Respiratory Distress Syndrome (HMD)
+Retinopathy of Prematurity
+Rh Isoimmunization
+Seizure Disorder
+Sepsis
+Small for Gestational Age
+Thrombocytopenia
+Other
+
+[Nutrition]
+ 
+Breast Milk
+Similac with Iron
+Similac without Iron
+Enfamil with Iron
+Enfamil without Iron
+Neocare
+Special Care
+Isomil
+Prosobee
+Nutramigen
+Alimentum
+
+[Route]
+ 
+PO
+NG
+JG
+GT
+JT
+
+[Supplement]
+ 
+Rice Cereal
+Oatmeal Cereal
+Human Milk Fortifier
+Neocare
+Polycose
+
+[DischargeStudyOutcomes]
+Not Necessary
+To Be Scheduled
+Necessary and Scheduled
+Results Suspect
+Results Normal
+Results Abnormal
+
+[ApneaStudies]
+Apnea Study
+Pneumogram
+Polysomnogram
+4-Channel
+5-Channel
+Trend
+
+[PEItems]
+General
+Head
+Eyes
+Ears
+Nose
+Mouth
+Chest
+Heart
+Abdomen
+Extremities
+Spine
+Anus
+GU
+Neuro
+Skin
+Other
+
+[RadProcedures]
+Head Ultrasound
+Chest X-ray
+Other Radiographic Procedure
+
+[Referral]
+Home Health Care
+Visiting Nurse Agency
+Occupational or Physical Therapist
+Social Worker
+Respiratory Therapist
+Oxygen Equipment Therapist
+Monitor Therapist
+Parent Support Group
+
+[Vaccinations]
+DTP
+DT
+Hepatitis B
+Polio
+Respigam
+Other
+
+[Studies]
+Vision
+Hearing
+Developmental
+Neuro

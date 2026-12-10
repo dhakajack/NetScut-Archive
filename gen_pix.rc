@@ -1,0 +1,111 @@
+#gen_pix.rc
+#field1: filespec
+#field2: description of file
+#delimiter is colon (:)
+Rennert1:Distrophic Dwarfism, hitchhiker's thumb
+Rennert2:<term>Conradi-Hunerman</term> Syndrome
+Rennert3:<term>Hypothyroid</term>
+Rennert4:<term>Smith-Lemli-Opitz</term>
+Rennert5:<term>Retinoid Embryopathy</term>
+Rennert6:<term>Hypothyroidism</term>
+Rennert7:<term>Hypothyroidism</term>
+Rennert8:<term>Hypothyroidism</term>
+Rennert9:<term>Menkes</term> Kinky Hair Disease
+Rennert10:<term>Neuroblastoma</term>
+Rennert11:<term>Anorexia</term> Nervosa
+Rennert12:<term>Anorexia</term> Nervosa
+Rennert13:Vitamin D Resistant <term>Rickets</term>
+Rennert14:Ricketic Rosary (<term>rickets</term>)
+Rennert15:Ricketic Wrists (<term>rickets</term>)
+Rennert16:<term>Hypopituitarism</term>, <term>Median Facial Cleft</term> Syndrome
+Rennert17:<term>Congenital Adrenal Hyperplasia</term>
+Rennert18:<term>Congenital Adrenal Hyperplasia</term>
+Rennert19:<term>Cushing</term> Disease
+Rennert20:<term>Cushing</term> Disease
+Rennert21:Monilial Dermatitis
+Rennert22:<term>Epidermolysis Bullosa</term>
+Rennert23:<term>Epidermolysis Bullosa</term>
+Rennert24:<term>Whistling</term> Face Syndrome
+Rennert26:<term>Mucopolysaccharidosis</term>
+Rennert27:<term>Mucopolysaccharidosis</term>
+Rennert28:<term>Chondrodystrophia punctata</term> and <term>rhizomelia</term>
+Rennert30:<term>Conradi-Hunerman Syndrome</term>
+Rennert31:<term>Hypopituitarism</term>
+Rennert32:<term>Noonan</term> Syndrome
+Rennert33:<term>Scleroderma</term>
+Rennert34:<term>Scleroderma</term>
+Rennert35:<term>Varicella</term> (<term>Chicken Pox</term>)
+Rennert36:<term>Varicella</term> (<term>Chicekn Pox</term>)
+Rennert37:<term>Measles</term> (<term>rubeola</term>)
+Rennert39:<term>Cretinism</term>
+Rennert40:<term>Cornelia de Lange</term> Syndrome
+Rennert41:<term>Radial Aplasia</term> Anomaly
+Rennert42:<term>Chrohns</term> Disease
+Rennert43:<term>Fetal Alcohol Syndrome</term>
+Rennert44:<term>Caudal Regression</term> Syndrome
+Rennert45:<term>Goldenhar</term> Syndrome
+Rennert46:<term>Treacher-Collins</term> Syndrome
+Rennert47:<term>Encephalocele</term>
+Rennert48:<term>Prune Belly</term> Syndrome
+Rennert49:<term>Henoch-Scholein Purpura</term>
+Rennert50:<term>Henoch-Scholein Purpura</term>
+Rennert2-1:<term>Wilsons</term> Disease
+Rennert2-3:<term>Progeria</term>, age 11 months
+Rennert2-4:<term>Thanatophoric</term> Dwarf
+Rennert2-5:<term>Lesch</term> nodules
+Rennert2-6:<term>Neurofibromatosis</term>, Type I
+Rennert2-7:<term>Polydactyly</term>
+Rennert2-9:<term>Fragile X</term> Syndrome
+Rennert2-10:<term>Crouzon</term> Syndrome
+Rennert2-11:<term>Osteopetrosis</term>, X-ray of legs
+Rennert2-12:<term>Osteopetrosis</term>, X-ray of chest
+Rennert2-13:<term>Osteopetrosis</term>, X-ray of skull
+Rennert2-14:<term>Osteopetrosis</term>, 14 years of age
+Rennert2-16:<term>Turner</term> Syndrome (close-up of neck)
+Rennert2-17:<term>Turner</term> Syndrome (face and chest)
+Rennert2-18:<term>Turner</term> Syndrome (full body)
+Rennert2-22:<term>Prader-Willi</term> Syndrome, profile
+Rennert2-23:<term>Prader-Willi</term> Syndrome, frontal
+Rennert2-24:<term>Beckwith</term> Syndrome
+Rennert2-26:<term>Karyotype</term>
+Rennert2-27:<term>Holoprosencephaly</term>
+Rennert2-28:<term>Hydrocephalus</term>, cleft lip
+Rennert2-29:<term>Meningomyelocele</term>
+Rennert2-31:<term>Fetal Alcohol</term> Syndrome
+Rennert2-33:<term>Gastroschisis</term>
+Rennert2-34:<term>Meckel-Gruber</term> Syndrome
+Rennert2-35:<term>Encephalocele</term>
+Rennert2-36:<term>Encephalocele</term>, frontal
+Rennert2-37:Congenital cataract from <term>Rubella</term>
+Rennert2-38:<term>Goldenhar</term> Syndrome
+Rennert2-39:Severe <term>Goldenhar</term> Syndrome
+Rennert2-40:<term>Achondroplastic</term> dwarf
+Rennert2-41:<term>Pfeiffer</term> Syndrome
+Rennert2-42:<term>Crouzon</term> Syndrome
+Rennert2-43:<term>Crouzon</term> Syndrome
+Rennert2-44:<term>Achrondrogenesis</term> (X-ray)
+Rennert2-45:<term>Achrondrogenesis</term>
+Rennert2-46:<term>Rubinstein-Tabyi</term> Syndrome(palate)
+Rennert2-47:<term>Rubinstein-Tabyi</term> Syndrome
+Rennert2-48:Multiple Congenital Anomalies
+Rennert4-1:<term>Progeria</term>, 11 months, profile
+Rennert4-4:<term>Isosexual Precocity</term>
+Rennert4-5:<term>Isosexual Precocity</term>
+Rennert4-7:<term>Leprechaunism</term>
+Rennert4-12:<term>Trisomy 13</term>
+Rennert4-13:<term>Trisomy 13</term>
+Rennert4-47:<term>Dermatomyositis</term>
+Rennert4-49:<term>Hydroencephalocele</term>
+Rennert4-50:<term>Clitoromegaly</term>
+Rennert4-51:<term>Congenital Adrenal Hyperplasia</term>
+Rennert4-52:<term>Chrondysplasia punctata</term>, <term>Rhizomelia</term>, X-ray
+Rennert4-53:<term>Chrondysplasia punctata</term>
+Rennert4-54:<term>Polydactyly</term>, toes
+Rennert4-55:<term>Polydactyly</term>, hands
+Rennert4-56:<term>Chicken Pox</term> (<term>Varicella</term>)
+Rennert4-57:<term>Chicken Pox</term> (<term>Varicella</term>), close-up
+Rennert4-58:Coin Rubbing, Vietnamese Folk Medicine
+Rennert4-59:<term>Polydactyly</term>, hand
+Rennert4-67:<term>Glycogen Storage Disease</term>
+Rennert4-68:<term>Hypothyroidism</term>, 4 years of age
+Rennert4-69:<term>Hypochrondrogenesis</term>, X-ray

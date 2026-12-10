@@ -26,7 +26,7 @@ Earlier versions of the website are available at, for example:
 
 - `growth.cgi`: Processes user form input and calculates anthropometric indices using the data in the `growth.pl` module.
 - `growth.pl`: Contains data describing the height, weight, weight-for-length and head circumference reference curves.
-- Please refer to [notes and acknowledgements(https://netscut.templaro.com/nutrition/growth_discussion.html#ack)] about these anthropometric programs.
+- Please refer to [notes and acknowledgements](https://netscut.templaro.com/nutrition/growth_discussion.html#ack) about these anthropometric programs.
 
 ### General Libraries
 

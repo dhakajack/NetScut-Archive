@@ -16,6 +16,10 @@ The calculators have not been validated against contemporary clinical standards 
 
 Some underlying computational methods may nevertheless be of interest for historical, educational, or software development purposes.
 
+Earlier versions of the website are available at, for example: 
+
+2001 Snapshot: [http://gucfm.georgetown.edu/welchjj/netscut](https://web.archive.org/web/20010728004909/http://gucfm.georgetown.edu/welchjj/netscut/)
+
 ## Programs and Modules
 
 ### Nutrition

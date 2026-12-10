@@ -21,3 +21,36 @@ clinical decision-making or patient care.
 
 Some underlying computational methods may nevertheless be of interest for historical, educational, or software 
 development purposes.
+
+## Programs and Modules
+
+###Nutrition	
+growth.cgi	Processes user form input and calculates anthropometric indices using the data in the growth.pl module.
+growth.pl	Contains data describing the height, weight, weight-for-length and head circumference reference curves.
+
+###General Libaries	
+temporal.pl	Routines dealing with time calculations and conversions
+peds.pl	Routines frequently used in pediatrics
+forms-welchjj.pl	Miscellaneous forms-related routines
+tables.pl	The "pseudotable" routine -- make a table of fixed-width characters
+
+###PICU/Emergency	
+code_meds.cgi	Processes and formats data returned from codemeds.pl
+code_meds.pl	Defines code medication doses and drip rates based on patient age and weight
+airway.cgi	Specifies the airway equipment required for a given age or weight
+airway_age.rc	The data file for airway equipment by age
+airway_weight.rc	The datafile for airway equipment by weight
+peds_vitals.cgi	Calculates a table given the normal vital signs for a patient of given age
+vitals.rc	The datafile used by peds_vitals.cgi
+
+###Neonatology	
+respigam.cgi	Calculates the dosage of respigam and recommends an infusion protocol
+
+###Heme-Onc	
+iv_iron.cgi	Calculates the dosage of iv-iron required to correct a given hematocrit
+ivig.cgi	Calculates the dosage and infusion protocol for iv Ig
+
+###Utility	
+listing.cgi	Provides a listing of source code
+cgi-lib.pl	* Not a NetScut file, part of the PERL distribution
+
